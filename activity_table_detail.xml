@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/creamy">
+
+    <TextView
+        android:id="@+id/tableDetailTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/burgundy"
+        android:padding="16dp"/>
+
+    <TextView
+        android:id="@+id/noOrderText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="На этом столе нет активного заказа"
+        android:textSize="16sp"
+        android:textColor="#AAAAAA"
+        android:gravity="center"
+        android:padding="32dp"
+        android:visibility="gone"/>
+
+    <LinearLayout
+        android:id="@+id/orderContent"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:background="@color/white"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:id="@+id/orderStatusText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textSize="14sp"
+                android:textColor="@color/burgundy"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/orderGuestsText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:textColor="#888888"
+                android:layout_marginEnd="12dp"/>
+
+            <TextView
+                android:id="@+id/orderTotalText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/text"/>
+
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/tableItemsRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:padding="8dp"/>
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/billBtn"
+        style="@style/BurgundyButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Выдать счёт"
+        android:layout_margin="16dp"/>
+
+</LinearLayout>

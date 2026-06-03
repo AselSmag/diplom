@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_hall"
+        android:icon="@android:drawable/ic_menu_mapmode"
+        android:title="Зал"/>
+    <item
+        android:id="@+id/nav_calls"
+        android:icon="@android:drawable/ic_menu_call"
+        android:title="Вызовы"/>
+    <item
+        android:id="@+id/nav_waiter_profile"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Профиль"/>
+</menu>
